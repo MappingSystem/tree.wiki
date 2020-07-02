@@ -1,7 +1,9 @@
 __TOC__
 
 ==Arsitektur==
-[[https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png]]
+
+[[https://raw.githubusercontent.com/chetabahana/tree/gh-pages/test/fixtures/three.graphql/assets/screenshot.png]]
+
 ===React===
 * [[Transforming Elements In React|https://medium.com/javascript-inside/transforming-elements-in-react-8e411c0f1bba]]
 * [[React.createElement: type is invalid|https://github.com/ReactTraining/react-router/issues/4477]]
