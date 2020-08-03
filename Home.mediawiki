@@ -2,7 +2,7 @@ __TOC__
 
 ==Arsitektur==
 
-[[<img src=https://raw.githubusercontent.com/chetabahana/tree/gh-pages/test/fixtures/three.graphql/assets/screenshot.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Internal]]
+[[<img src=https://github.com/chetabahana/tree/wiki>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Internal]]
 
 ===React===
 * [[Transforming Elements In React|https://medium.com/javascript-inside/transforming-elements-in-react-8e411c0f1bba]]
