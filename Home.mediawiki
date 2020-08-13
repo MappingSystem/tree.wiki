@@ -2,7 +2,7 @@ __TOC__
 
 ==Arsitektur==
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Internal]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#Identifikasi]]
 
 ===React===
 * [[Transforming Elements In React|https://medium.com/javascript-inside/transforming-elements-in-react-8e411c0f1bba]]
