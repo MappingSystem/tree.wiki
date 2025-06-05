@@ -177,7 +177,6 @@ class fibbo(IStrategy):
 
     # See the config
     trailing_stop = True
-    use_exit_signal = True
     exit_profit_only = False
     use_custom_stoploss = True
     process_only_new_candles = True

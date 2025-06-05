@@ -418,7 +418,7 @@
         "heartbeat_interval": 60
     },
     "strategy": "fibbo",
-    "use_exit_signal": true,
+    "use_exit_signal": false,
     "dataformat_ohlcv": "feather",
     "dataformat_trades": "feather",
     "recursive_strategy_search": false,
